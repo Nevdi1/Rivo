@@ -1,0 +1,65 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:400,500,600);
+@import url(https://fonts.googleapis.com/css?family=Roboto+Slab:500,700);
+@import url(https://fonts.googleapis.com/css?family=Roboto+Serif:600);
+
+
+/*
+&display=swap
+&display=swap&subset=cyrillic-ext
+*/
+
+/* ОБНУЛЕНИЕ СТИЛЕЙ */
+*,
+*::before,
+*::after {
+	margin: 0;
+	border: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html,
+body {
+	min-height: 100vh;
+}
+
+body {
+	overflow-x: hidden;
+}
+
+li {
+	list-style: none;
+}
+
+a,
+a:visited {
+	text-decoration: none;
+}
+
+a {
+	color: inherit;
+}
+
+a:hover {
+	text-decoration: none;
+}
+
+button {
+	cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-weight: inherit;
+	font-size: inherit;
+}
+
+img {
+	vertical-align: top;
+	max-width: 100%;
+	object-fit: cover;
+}
